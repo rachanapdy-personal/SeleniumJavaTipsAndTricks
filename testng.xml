@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="DemoSuite" parallel="classes" thread-count="3">
+    <test name="GoogleTest">
+        <classes>
+            <class name="TestngAssertExample"/>
+            <class name="GoogleTest"/>
+            <class name="BingTest"/>
+        </classes>
+    </test>
+</suite>
